@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "Growly",
+    "slug": "growly",
+    "owner": "helping_projects",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "growly",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F7F8F4",
+    "primaryColor": "#398D74",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.growly.mobile",
+      "usesAppleSignIn": true
+    },
+    "android": {
+      "package": "app.growly.mobile",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#F7F8F4"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "color": "#398D74"
+        }
+      ],
+      [
+        "expo-share-intent",
+        {
+          "iosActivationRules": {
+            "NSExtensionActivationSupportsWebURLWithMaxCount": 1,
+            "NSExtensionActivationSupportsWebPageWithMaxCount": 1,
+            "NSExtensionActivationSupportsText": true
+          },
+          "androidIntentFilters": [
+            "text/*"
+          ]
+        }
+      ],
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "7dacc5a9-dd23-466c-b3a2-1f9240ebb5ce"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    }
+  }
+}
