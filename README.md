@@ -1,1 +1,1 @@
-# -growly-app
+# Growly-app
